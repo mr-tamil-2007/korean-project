@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Korean Learning Studio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <h1>한국어 Korean Learning</h1>
+  <p>Learn Hangul with stroke order and pronunciation</p>
+</header>
+
+<main class="container">
+
+  <section class="welcome">
+    <h2>Korean Alphabet – Stroke Order</h2>
+    <p>Choose any letter. Every card shows the numbered writing order and direction arrows.</p>
+  </section>
+
+  <section>
+    <h2>Basic Consonants</h2>
+    <div class="letter-grid" id="basic"></div>
+  </section>
+
+  <section>
+    <h2>Double Consonants</h2>
+    <div class="letter-grid" id="double"></div>
+  </section>
+
+  <section>
+    <h2>Basic Vowels</h2>
+    <div class="letter-grid" id="vowels"></div>
+  </section>
+
+  <section>
+    <h2>Combined Vowels</h2>
+    <div class="letter-grid" id="doubleVowels"></div>
+  </section>
+
+  <section class="learning-card" aria-live="polite">
+
+    <div class="letter-preview">
+      <span id="bigLetter">ㄱ</span>
+      <p>Selected Letter</p>
+    </div>
+
+    <div class="letter-info">
+      <h2 id="letterTitle">ㄱ – Giyeok</h2>
+
+      <p>Pronunciation: <strong id="sound">g / k</strong></p>
+
+      <p id="tip">Select a letter to see its explanation.</p>
+
+      <h3>Stroke Order</h3>
+
+      <div class="selected-strokes" id="selectedStrokes"></div>
+
+      <p id="strokeStatus">Follow the numbered strokes in order.</p>
+
+      <button id="soundButton" type="button">
+        🔊 Listen to Korean
+      </button>
+
+      <div class="example">
+        <h3>Example</h3>
+        <span id="example">가</span>
+        <p id="meaning">ga</p>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  Korean Learning Studio | Beginner Level
+</footer>
+
+</body>
+</html>
